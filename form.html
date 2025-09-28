@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pajoan Sriwijaya</title>
+
+  <!-- css -->
+  
+
+  <!-- bootstrap -->
+  <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- sweetalert2 -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <!-- sweetalert2 -->
+
+</head>
+
+<body>
+
+  <div id="contact" class="py-5">
+    <div class="container">
+      <div class="row justify-content-center ">
+        <div class="col-lg-6">
+          <a href="./index.html" class="text-link">
+            Kembali ke Beranda</a>
+
+          <div class=" text-center mt-5">
+            <div class="">
+              <img src="./asset/lofoarm.png" alt="logo" width="35%" />
+            </div>
+          </div>
+
+          <h2 class="text-center mb-4 mt-3">
+            Silahkan Masukkan Pesanan Anda
+          </h2>
+          <form id="collabForm">
+            <div class="mb-3">
+              <label for="name" class="form-label">Nama</label>
+              <input type="text" class="form-control" id="name" placeholder="Masukkan nama kamu" />
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">No telepon</label>
+              <input type="text" class="form-control" id="email" placeholder="Masukkan nomor telepon anda" />
+            </div>
+
+            <div class="mb-3">
+              <label for="message" class="form-label">Alamat</label>
+              <textarea class="form-control" id="message" rows="4" placeholder="Ceritakan kebutuhanmu di 
+sini..."></textarea>
+            </div>
+
+            <div class="mb-3">
+              <label for="message" class="form-label">Pilihan Menu</label>
+              <select name="menu-scroll" id="menu" class="form-control" required>
+                <option value="">-- Pilih Menu --</option>
+                <option value="pempek">Pempek - Rp 18.000</option>
+                <option value="pindang patin">Pindang Patin - Rp 22.000</option>
+                <option value="mie celor">Mie Celor - Rp 13.000</option>
+                <option value="es teh">Es Teh - Rp 10.000</option>
+                <option value="es kacang merah">Es Kacang Merah - Rp 10.000</option>
+                <option value="es degan">Es Degan - Rp 10.000</option>
+
+
+              </select>
+
+
+
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Jumlah Pesanan</label>
+              <input type="number" id="jumlah" name="jumlah" min="1" value="1" class="form-control" required>
+            </div>
+
+            <button type="submit" class="btn btn-utama w-100">
+              Kirim Pesan
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('collabForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      Swal.fire({
+        title: 'Yeay 🎉',
+        text: 'Berhasil kirim pesan, pesanan anda akan segera kami buat!',
+        icon: 'success',
+        confirmButtonText: 'Oke Siap 🚀'
+      });
+
+      this.resset();
+    });
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,327 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    font-family: poppins;
+}
+
+/* navbar */
+.navbar {
+    background-color: #0d0d0d;
+    box-shadow: 0px 10px 10px rgba(0, 0, 0, 0);
+}
+
+.navbar-brand img {
+    width: 25%;
+}
+
+.navbar-nav {
+    margin-left: auto;
+}
+
+.navbar-nav a {
+    color: #FFFFFF;
+}
+
+.navbar-nav a:hover {
+    color: #FF6B6B;
+}
+
+/* button */
+.btn-utama {
+    background-color: #FF6B6B !important;
+    color: white !important;
+    border-radius: 10px;
+}
+
+.btn-utama:hover {
+    background-color: #E55A5A !important;
+    box-shadow: 0px 10px 10px rgba(229, 90, 90, 0.2);
+    transform: scale(1.1);
+    transition: all 0.4s ease-in-out;
+}
+
+/* hero */
+/* Hero Section - Diperbaiki */
+#hero {
+    height: 100vh;
+    background-image: url('./asset/1.jpg');
+    background-size: cover;
+    background-position: center; /* Tambah ini agar gambar tidak bergeser */
+    position: relative; /* KRITIS: Ini bikin ::before terikat ke #hero, dan konten bisa di atasnya */
+    display: flex; /* Opsional: Untuk center vertical mudah */
+    align-items: center; /* Center vertical */
+    justify-content: center; /* Center horizontal */
+}
+
+#hero::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Overlay hitam semi-transparan */
+    z-index: 1; /* Di bawah konten (z-index 2) */
+    top: 0;
+    left: 0; /* Pastikan cover full */
+}
+
+#hero h1 {
+    margin-top: 90px; 
+    font-size: 50px;
+    text-align: center;
+    color: #FFFFFF;
+    position: relative; /* Pastikan relative untuk z-index */
+    z-index: 2; /* Di atas overlay */
+    margin-bottom: 1rem; /* Spacing ke p */
+}
+
+#hero p {
+    text-align: center;
+    color: #e0e0e0;
+    position: relative;
+    z-index: 2;
+    font-style: italic;
+    margin-bottom: 2rem; /* Spacing ke button */
+}
+
+/* PERBAIKAN: Selector z-index dan styling untuk button */
+.btn-utama {
+    z-index: 2; /* Di atas overlay, sama seperti h1/p */
+    position: relative; /* Pastikan relative */
+    display: inline-block; /* Agar bisa center */
+    background-color: rgba(255, 255, 255, 0.9); /* Background putih semi-transparan agar terlihat di atas gambar */
+    color: #333; /* Teks gelap untuk kontras */
+    padding: 12px 30px; /* Ukuran button */
+    border-radius: 50px; /* Rounded */
+    text-decoration: none; /* Hapus underline */
+    font-weight: 600; /* Bold */
+    font-size: 18px; /* Sesuaikan ukuran */
+    transition: background-color 0.3s ease, transform 0.3s ease; /* Hover effect */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Shadow agar "mengambang" */
+}
+
+.btn-utama:hover {
+    background-color: #fff; /* Full white on hover */
+    transform: translateY(-2px); /* Lift effect */
+    color: #FF6B35; /* Warna oranye jika mau, atau biarkan gelap */
+}
+
+/* Pastikan container/row center konten */
+#hero .row {
+    width: 100%;
+    text-align: center; /* Center text dan button */
+}
+
+/* menu */
+#menu {
+    margin-top: 100px;
+    padding: 20px 0; /* Spacing keseluruhan, tanpa ubah banyak */
+}
+#menu h4 {
+    letter-spacing: 10px;
+    font-size: 2rem; /* Ukuran standar, tanpa terlalu besar */
+    margin-bottom: 2rem;
+}
+#menu .menu-scroll {
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding: 10px;
+    /* Hapus gap dan align-items – biar margin-left handle spacing */
+}
+#menu .menu-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+#menu .card-img-top {
+    height: 180px; /* Fixed height gambar agar proporsional, tapi tidak terlalu kaku */
+    object-fit: cover; /* Gambar cover full tanpa distorsi */
+    width: 100%;
+}
+
+#menu .card-body {
+    padding: 15px; /* Padding standar Bootstrap */
+    min-height: 200px; /* Tambah min-height ringan agar card-body punya ruang minimal, harga+icon tidak terlalu atas di card pendek */
+}
+
+#menu .card {
+    flex: 0 0 auto;
+    width: 250px;
+    margin-top: 10px;
+    margin-left: 25px; /* Spacing antar card */
+    border: none;
+    border-radius: 10px;
+    /* Hapus height fixed – biar dinamis berdasarkan konten */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Shadow ringan default */
+}
+
+#menu .card-text {
+    font-size: 12px;
+    margin-bottom: 10px; /* Spacing ke div bottom */
+}
+#menu .card:hover {
+    box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.1);
+    transform: translateY(-3px); /* Lift ringan, tanpa scale */
+    transition: all 0.3s ease-in-out;
+}
+
+#menu .harga {
+    font-size: 16px;
+    color: red;
+    font-weight: bold;
+}
+#menu .icon {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+#menu .icon:hover {
+    transform: scale(1.1);
+}
+
+#menu .card-body .harga {
+    font-size: 16px;
+    color: red;
+    margin-top: auto;
+}
+
+#menu .card-body .icon {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    transition: transform 0.2s;
+    margin-top: auto;
+}
+
+#menu .card-body .icon:hover {
+    transform: scale(1.1);
+}
+
+/* profi */
+#profil {
+    margin-top: 100px;
+    background-image: url('./asset/6.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 0; /* Ubah: Kurangi dari 50px ke 20px agar spacing atas/bawah lebih ketat, teks naik sedikit */
+}
+
+#profil::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+    top: 0;
+    left: 0;
+}
+
+#profil h4 {
+    letter-spacing: 10px;
+    padding: 0;
+    text-align: center;
+    color: white;
+    position: relative;
+    z-index: 2;
+    margin-bottom: 10rem;
+    font-size: 2.5rem;
+}
+
+#profil p {
+    margin-top: -5rem;
+    font-size: 12px;
+    line-height: 1.6;
+    text-align: center;
+    color: white;
+    position: relative;
+    z-index: 2;
+    font-style: italic;
+}
+
+/* cta */
+#cta {
+    margin-top: 100px;
+}
+
+#cta .bg {
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+#cta h1 {
+    padding: 10px;
+}
+
+/* footer */
+footer {
+    margin-top: 50px;
+    background-color: #1F2937;
+    padding: 30px;
+    text-align: center;
+    color: white;
+}
+
+
+
+/* mobile responsive */
+@media (max-width : 992px) {
+    #hero {
+        text-align: center;
+    }
+
+    #hero h1 {
+        font-size: 40px;
+    }
+
+    #hero img {
+        margin-top: 30px;
+    }
+
+    #layanan .card {
+        margin-top: 20px;
+        border-radius: 15px;
+    }
+
+    #profil {
+        text-align: center;
+    }
+
+    #profil h1 {
+        font-size: 40px;
+    }
+
+    #profil p {
+        width: 100%;
+    }
+
+    #porto .card {
+        margin-top: 20px;
+    }
+
+    #cta .bg {
+        font-size: 30px;
+        padding: 20px;
+    }
+
+    #cta h1 {
+        font-size: 35px;
+    }
+
+    #cta p {
+        font-size: 14px;
+    }
+
+    footer {
+        color: white;
+        font-size: 14px;
+    }
+
+}
+

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pajoan Sriwijaya</title>
+
+    <!-- css -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</head>
+
+<body> 
+
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><img src="./asset/9.png" alt=""></a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <div class="navbar-nav gap-3">
+                    <a class="nav-link" href="#hero">Beranda</a>
+                    <a class="nav-link" href="#menu">Menu</a>
+                    <a class="nav-link" href="#profil">Profil</a>
+                    <a class="nav-link" href="kontak.html">Kontak</a>
+
+                </div>
+            </div>
+
+    </nav>
+    <!-- navbar -->
+
+    <!-- hero -->
+    <div id="hero">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-">
+                    <h1>Cita Rasa dari Bumi Sriwijaya</h1>
+                    <p>Nikmati warisan kuliner Wong Kito dengan rasa asli dan resep turun-temurun</p>
+                    <a class="btn btn-utama" href="form.html">Pesan Sekarang</a>
+                    <div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- hero -->
+
+   <!-- menu -->
+<!-- menu -->
+<div id="menu">
+    <h4 class="text-center">MENU</h4>
+    <div class="menu-scroll">
+        <!-- Card 1 -->
+        <div class="card bg-body-tertiary">
+            <img src="./asset/pempek.jpeg" class="card-img-top" alt="Pempek">
+            <div class="card-body d-flex flex-column"> <!-- Tambah: d-flex flex-column (Bootstrap flex vertikal) -->
+                <h5 class="card-title text-center">Pempek</h5>
+                <p class="card-text text-center text-muted"> <!-- Hapus flex-grow-1 dulu, biar dinamis -->
+                    Pempek ikan dengan tekstur kenyal, rasa gurih, disajikan dengan kuah cuka khas.
+                </p>
+                <div class="d-flex justify-content-between align-items-center mt-auto"> <!-- Ubah: mt-3 -> mt-auto (push ke bottom) -->
+                    <span class="harga">Rp 15.000</span>
+                    <a href="form.html"><img src="./asset/add.png" alt="Tambah" class="icon"></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card bg-body-tertiary">
+            <img src="./asset/patin.jpeg" class="card-img-top" alt="Pindang Patin">
+            <div class="card-body d-flex flex-column">
+                <h5 class="card-title text-center">Pindang Patin</h5>
+                <p class="card-text text-center text-muted">
+                    Pindang Patin, ikan patin segar dimasak dengan bumbu khas, menghasilkan kuah kaya rasa dan aroma yang menggugah selera.
+                </p>
+                <div class="d-flex justify-content-between align-items-center mt-auto">
+                    <span class="harga">Rp 22.000</span>
+                    <a href="form.html"><img src="./asset/add.png" alt="Tambah" class="icon"></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card bg-body-tertiary">
+            <img src="./asset/mie.jpeg" class="card-img-top" alt="Mie Celor">
+            <div class="card-body d-flex flex-column">
+                <h5 class="card-title text-center">Mie Celor</h5>
+                <p class="card-text text-center text-muted">
+                    Mie Celor, mie tebal khas Palembang disiram kuah santan gurih dengan topping telur dan ebi, kaya rasa dan nikmat disantap hangat.
+                </p>
+                <div class="d-flex justify-content-between align-items-center mt-auto">
+                    <span class="harga">Rp 13.000</span>
+                    <a href="form.html"><img src="./asset/add.png" alt="Tambah" class="icon"></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card bg-body-tertiary">
+            <img src="./asset/degan.jpeg" class="card-img-top" alt="Es Degan">
+            <div class="card-body d-flex flex-column">
+                <h5 class="card-title text-center">Es Degan</h5>
+                <p class="card-text text-center text-muted">
+                    Es Degan, minuman segar dari kelapa muda pilihan dengan air kelapa alami dan es, cocok untuk melepas dahaga.
+                </p>
+                <div class="d-flex justify-content-between align-items-center mt-auto">
+                    <span class="harga">Rp 10.000</span>
+                    <a href="form.html"><img src="./asset/add.png" alt="Tambah" class="icon"></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="card bg-body-tertiary">
+            <img src="./asset/teh.jpeg" class="card-img-top" alt="Es Teh">
+            <div class="card-body d-flex flex-column">
+                <h5 class="card-title text-center">Es Teh</h5>
+                <p class="card-text text-center text-muted">
+                    Es Teh, teh segar disajikan dingin dengan es batu, menyegarkan dan pas dinikmati kapan saja.
+                </p>
+                <div class="d-flex justify-content-between align-items-center mt-auto">
+                    <span class="harga">Rp 10.000</span>
+                    <a href="form.html"><img src="./asset/add.png" alt="Tambah" class="icon"></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="card bg-body-tertiary">
+            <img src="./asset/es.jpeg" class="card-img-top" alt="Es Kacang Merah">
+            <div class="card-body d-flex flex-column">
+                <h5 class="card-title text-center">Es Kacang Merah</h5>
+                <p class="card-text text-center text-muted">
+                    Es Kacang Merah, minuman manis dingin dengan kacang merah lembut, santan, dan sirup, menyegarkan di cuaca panas.
+                </p>
+                <div class="d-flex justify-content-between align-items-center mt-auto">
+                    <span class="harga">Rp 10.000</span>
+                    <a href="form.html"><img src="./asset/add.png" alt="Tambah" class="icon"></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- menu -->
+
+<!-- menu -->
+
+    <!-- profil -->
+    <div id="profil">
+        <div class="container">
+            <h4 class="text-center">PROFILE</h4>
+            <div class="row d-flex align-items-center justify-content-center">
+
+                <div class="col text-muted">
+                    <p>
+                        Pajoan Sriwijaya menghadirkan cita rasa autentik Palembang langsung ke meja Anda. Setiap
+                        hidangan dibuat dengan resep turun-temurun dan bahan-bahan segar pilihan, sehingga menceritakan
+                        warisan kuliner Wong Kito yang lezat dan autentik.
+                    </p>
+                </div>
+                <div class="col text-muted">
+                    <p>
+                        Kami percaya bahwa makanan bukan hanya soal rasa, tapi juga pengalaman. Dari pempek klasik
+                        hingga menu khas lainnya, setiap sajian dibuat dengan perhatian penuh terhadap kualitas dan
+                        menghadirkan pengalaman kuliner yang hangat dan tak terlupakan.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+    <!-- profil -->
+
+    <!-- cta -->
+    <div id="cta">
+        <div class="container bg">
+            <div class="row">
+                <div class="col">
+                    <h1 class="text-center mt-5">Ingin coba pesan?</h1>
+                    <a class="btn btn-utama" href="form.html">Pesan Disini</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- cta -->
+
+    <!-- footer -->
+    <footer>
+        <div class="copyright">
+            <p>© 2025 Pajoan Sriwijaya. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <!-- footer -->
+
+</body>
+
+</html>
